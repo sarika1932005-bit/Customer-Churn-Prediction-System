@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn Prediction - Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #f8fafc, #dbeafe, #e0e7ff);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-lg shadow-lg sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white text-2xl">🧠</span>
+                    </div>
+                    <span
+                        class="text-xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">ChurnPredict
+                        AI</span>
+                </div>
+                <div class="flex gap-2">
+                    <button
+                        class="px-4 py-2 rounded-lg font-semibold bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-lg">
+                        Home
+                    </button>
+                    <button class="px-4 py-2 rounded-lg font-semibold text-gray-700 hover:bg-gray-100">
+                        Predict
+                    </button>
+                    <button class="px-4 py-2 rounded-lg font-semibold text-gray-700 hover:bg-gray-100">
+                        Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <div class="text-center py-12 animate-fade-in">
+            <div
+                class="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full mb-6 shadow-lg">
+                <span class="text-white text-5xl">🧠</span>
+            </div>
+            <h1
+                class="text-5xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-4">
+                Customer Churn Prediction System
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Leverage the power of Artificial Neural Networks to predict customer churn risk
+                and take proactive retention actions. Built for the telecom industry.
+            </p>
+            <div class="flex gap-4 justify-center">
+                <button
+                    class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
+                    Start Prediction
+                </button>
+                <button
+                    class="bg-white text-gray-700 px-6 py-3 rounded-lg font-semibold border-2 border-gray-300 hover:border-blue-500 hover:text-blue-600 transition-all duration-200">
+                    View Dashboard
+                </button>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div
+                class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300 text-center hover:scale-105 transition-transform">
+                <div
+                    class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-3xl">🧠</span>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">AI-Powered Predictions</h3>
+                <p class="text-gray-600">
+                    Advanced ANN model trained on telecom customer data with 80%+ accuracy
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300 text-center hover:scale-105 transition-transform">
+                <div
+                    class="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-3xl">📊</span>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Real-time Analytics</h3>
+                <p class="text-gray-600">
+                    Interactive dashboard with charts, trends, and comprehensive insights
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300 text-center hover:scale-105 transition-transform">
+                <div
+                    class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <span class="text-white text-3xl">💡</span>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Actionable Insights</h3>
+                <p class="text-gray-600">
+                    Get personalized retention recommendations for each customer
+                </p>
+            </div>
+        </div>
+
+        <!-- Tech Stack -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mb-12 bg-gradient-to-br from-slate-50 to-slate-100">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Technology Stack</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <p class="font-bold text-gray-800">TensorFlow</p>
+                    <p class="text-sm text-gray-600">Deep Learning</p>
+                </div>
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <p class="font-bold text-gray-800">FastAPI</p>
+                    <p class="text-sm text-gray-600">Backend API</p>
+                </div>
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <p class="font-bold text-gray-800">React</p>
+                    <p class="text-sm text-gray-600">Frontend UI</p>
+                </div>
+                <div class="text-center p-4 bg-white rounded-lg shadow-sm">
+                    <p class="font-bold text-gray-800">MongoDB</p>
+                    <p class="text-sm text-gray-600">Database</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model Info -->
+        <div class="bg-white rounded-xl shadow-lg p-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">About the Model</h2>
+            <div class="space-y-3 text-gray-700">
+                <p><strong>Architecture:</strong> Artificial Neural Network (ANN) with 4 layers</p>
+                <p><strong>Dataset:</strong> Telco Customer Churn (7,000+ records)</p>
+                <p><strong>Features:</strong> 19 customer attributes including demographics, services, and billing</p>
+                <p><strong>Performance:</strong> Accuracy: 82%+, ROC-AUC: 85%+</p>
+                <p><strong>Training:</strong> Class-weighted learning with early stopping and batch normalization</p>
+            </div>
+        </div>
+
+        <!-- Setup Instructions -->
+        <div class="mt-12 bg-yellow-50 border-2 border-yellow-300 rounded-xl p-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">⚠️ This is a Static Preview</h2>
+            <p class="text-gray-700 mb-4">
+                To run the full interactive application with ML predictions, you need to:
+            </p>
+            <ol class="list-decimal list-inside space-y-2 text-gray-700 mb-4">
+                <li>Enable PowerShell scripts: <code
+                        class="bg-gray-200 px-2 py-1 rounded">Set-ExecutionPolicy RemoteSigned</code></li>
+                <li>Install frontend dependencies: <code class="bg-gray-200 px-2 py-1 rounded">npm install</code></li>
+                <li>Run the frontend: <code class="bg-gray-200 px-2 py-1 rounded">npm run dev</code></li>
+                <li>Train the ML model and start the backend (see README.md)</li>
+            </ol>
+            <p class="text-gray-700">
+                <strong>Location:</strong> <code
+                    class="bg-gray-200 px-2 py-1 rounded">c:\Users\aryal\OneDrive\Documents\customer churn</code>
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white/80 backdrop-blur-lg border-t border-gray-200 mt-12">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="text-center md:text-left">
+                    <p class="text-gray-700 font-semibold">Customer Churn Prediction System</p>
+                    <p class="text-gray-600 text-sm">AI-powered analytics for telecom industry</p>
+                </div>
+                <div class="text-center text-sm text-gray-600">
+                    © 2024 Customer Churn Prediction. Built with TensorFlow, FastAPI, React & MongoDB.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
